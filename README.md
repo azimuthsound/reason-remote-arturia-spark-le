@@ -53,6 +53,10 @@ The touchpad X/Y are defined in the codec but not mapped.
 
 On macOS the Remote folder is `~/Library/Application Support/Propellerhead Software/Remote/`; on Windows it's `%APPDATA%\Propellerhead Software\Remote\`.
 
+## Discussion
+
+ReasonTalk thread: https://forum.reasontalk.com/viewtopic.php?t=7512285
+
 ## Licence
 
 MIT — see `LICENSE`.
